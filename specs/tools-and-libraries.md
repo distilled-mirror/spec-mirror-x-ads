@@ -1,0 +1,69 @@
+# Tools and libraries
+
+> Official tools and community client libraries for the X Ads API, including SDKs in multiple languages and helpers for managing campaigns and reports.
+
+## Official tools and libraries
+
+The X teams maintain a small number of SDKs that support the Ads API.
+
+Advertisers can also send website conversions through the official [Google Tag Manager server-side Conversion API template](https://docs.x.com/x-ads-api/measurement/gtm-server-side.md) without writing request code.
+
+### Python
+
+| | |
+| :- | :- |
+| **Clients** | -- |
+| **SDKs / Libraries** | [twitter-python-ads-sdk](https://github.com/xdevplatform/twitter-python-ads-sdk) |
+| **Tools** | -- |
+
+### Ruby
+
+| | |
+| :- | :- |
+| **Clients** | -- |
+| **SDKs / Libraries** | [twitter-ruby-ads-sdk](https://github.com/xdevplatform/twitter-ruby-ads-sdk) |
+| **Tools** | -- |
+
+### Additional resources
+
+**[Postman collection](https://www.postman.com/planetary-spaceship-933414/x-ads-api/collection/um1wtfz/x-ads-api?action=share\&creator=23357099)**
+
+Explore the Ads API endpoints using Postman, the visual REST client.
+
+***
+
+## Community tools and libraries
+
+These are some of the many community-supported libraries that cover the X Ads API, across several programming languages and platforms. The libraries listed here should support most features of the Ads API, unless otherwise noted - check with the authors for details.
+
+If you have built a library that supports the X APIs, please let us know about it via our [Developer Community forums](https://devcommunity.x.com/c/libraries-and-sdks/63).
+
+### PHP
+
+| | |
+| :- | :- |
+| **Clients** | -- |
+| **SDKs / Libraries** | [twitter-php-ads-sdk](https://github.com/hborras/twitter-php-ads-sdk) by [@hborras](https://github.com/hborras)  [codebird-php](https://github.com/jublo/codebird-php) by [@jublo](https://x.com/jublo) |
+| **Tools** | -- |
+
+### Java
+
+| | |
+| :- | :- |
+| **Clients** | -- |
+| **SDKs / Libraries** | [twitter4j-ads](https://github.com/sprinklr-inc/twitter4j-ads) by [@sprinklr](https://x.com/sprinklr) |
+| **Tools** | -- |
+
+### JavaScript / Node.js
+
+| | |
+| :- | :- |
+| **Clients** | -- |
+| **SDKs / Libraries** | [twitter-ads](https://github.com/FallenTech/twitter-ads) by [@FallenTech](https://github.com/FallenTech) |
+| **Tools** | -- |
+
+### Additional resources
+
+The community tools below can also be useful when working with the X Ads API.
+
+* [**twitter-ads-api-analytics-debugger**](https://github.com/smaeda-ks/twitter-ads-api-analytics-debugger): An Electron-based desktop application for X Ads Analytics API, by [@smaeda-ks](https://github.com/smaeda-ks)
